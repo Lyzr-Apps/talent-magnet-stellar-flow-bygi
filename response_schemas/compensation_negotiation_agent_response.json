@@ -1,0 +1,60 @@
+{
+  "agent_name": "Compensation Negotiation Agent",
+  "agent_id": "699ef2abc12ecc80678f9d37",
+  "description": "Manages salary negotiation conversations within defined budget constraints, references market benchmarks via web search, and recommends optimal offer ranges balancing candidate expectations and company limits.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "market_benchmarks": {
+      "role": "string",
+      "location": "string",
+      "median_salary": "string",
+      "salary_range": "string",
+      "data_sources": [
+        "string"
+      ]
+    },
+    "recommended_offer": {
+      "base_salary": "string",
+      "total_compensation": "string",
+      "reasoning": "string"
+    },
+    "negotiation_strategy": [
+      "string"
+    ],
+    "talking_points": [
+      "string"
+    ],
+    "benefits_to_highlight": [
+      "string"
+    ],
+    "analysis_summary": "string"
+  },
+  "example_response": {
+    "market_benchmarks": {
+      "role": "sample string",
+      "location": "sample string",
+      "median_salary": "sample string",
+      "salary_range": "sample string",
+      "data_sources": [
+        "sample string"
+      ]
+    },
+    "recommended_offer": {
+      "base_salary": "sample string",
+      "total_compensation": "sample string",
+      "reasoning": "sample string"
+    },
+    "negotiation_strategy": [
+      "sample string"
+    ],
+    "talking_points": [
+      "sample string"
+    ],
+    "benefits_to_highlight": [
+      "sample string"
+    ],
+    "analysis_summary": "sample string"
+  }
+}

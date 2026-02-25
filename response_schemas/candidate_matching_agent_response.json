@@ -1,0 +1,46 @@
+{
+  "agent_name": "Candidate Matching Agent",
+  "agent_id": "699ef284cbb0a5d344247863",
+  "description": "Semantically ranks shortlisted candidates against job requirements using skill alignment, experience fit, and cultural indicators; produces a scored ranking with match reasoning.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "ranked_candidates": [
+      {
+        "rank": "string",
+        "name": "string",
+        "overall_match": "string",
+        "skill_match": "string",
+        "experience_fit": "string",
+        "strengths": [
+          "string"
+        ],
+        "gaps": [
+          "string"
+        ],
+        "reasoning": "string"
+      }
+    ],
+    "matching_summary": "string"
+  },
+  "example_response": {
+    "ranked_candidates": [
+      {
+        "rank": "sample string",
+        "name": "sample string",
+        "overall_match": "sample string",
+        "skill_match": "sample string",
+        "experience_fit": "sample string",
+        "strengths": [
+          "sample string"
+        ],
+        "gaps": [
+          "sample string"
+        ],
+        "reasoning": "sample string"
+      }
+    ],
+    "matching_summary": "sample string"
+  }
+}

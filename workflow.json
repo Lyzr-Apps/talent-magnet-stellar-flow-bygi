@@ -1,0 +1,21 @@
+{
+  "nodes": [
+    { "id": "input_node", "type": "Input", "label": "Recruiter Input", "nodeCategory": "input" },
+    { "id": "sourcing_agent", "type": "Agent", "label": "Candidate Sourcing Agent", "nodeCategory": "agent" },
+    { "id": "matching_agent", "type": "Agent", "label": "Candidate Matching Agent", "nodeCategory": "agent" },
+    { "id": "evaluation_agent", "type": "Agent", "label": "Candidate Evaluation Agent", "nodeCategory": "agent" },
+    { "id": "scheduler_agent", "type": "Agent", "label": "Interview Scheduler Agent", "nodeCategory": "agent" },
+    { "id": "analysis_agent", "type": "Agent", "label": "Interview Analysis Agent", "nodeCategory": "agent" },
+    { "id": "negotiation_agent", "type": "Agent", "label": "Compensation Negotiation Agent", "nodeCategory": "agent" },
+    { "id": "offer_agent", "type": "Agent", "label": "Offer Generation Agent", "nodeCategory": "agent" }
+  ],
+  "edges": [
+    { "source": "input_node", "target": "sourcing_agent" },
+    { "source": "sourcing_agent", "target": "matching_agent" },
+    { "source": "matching_agent", "target": "evaluation_agent" },
+    { "source": "evaluation_agent", "target": "scheduler_agent" },
+    { "source": "scheduler_agent", "target": "analysis_agent" },
+    { "source": "analysis_agent", "target": "negotiation_agent" },
+    { "source": "negotiation_agent", "target": "offer_agent" }
+  ]
+}

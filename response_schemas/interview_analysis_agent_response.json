@@ -1,0 +1,46 @@
+{
+  "agent_name": "Interview Analysis Agent",
+  "agent_id": "699ef2e57b2f70521d37b7c3",
+  "description": "Analyzes interview transcripts/notes and compiles structured, unbiased evaluation reports covering technical competence, communication, culture fit, and overall recommendation.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "candidate_name": "string",
+    "dimensions": [
+      {
+        "dimension": "string",
+        "score": "string",
+        "evidence": "string"
+      }
+    ],
+    "strengths": [
+      "string"
+    ],
+    "concerns": [
+      "string"
+    ],
+    "overall_recommendation": "string",
+    "justification": "string",
+    "hiring_confidence": "string"
+  },
+  "example_response": {
+    "candidate_name": "sample string",
+    "dimensions": [
+      {
+        "dimension": "sample string",
+        "score": "sample string",
+        "evidence": "sample string"
+      }
+    ],
+    "strengths": [
+      "sample string"
+    ],
+    "concerns": [
+      "sample string"
+    ],
+    "overall_recommendation": "sample string",
+    "justification": "sample string",
+    "hiring_confidence": "sample string"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "agent_name": "Offer Generation Agent",
+  "agent_id": "699ef2d5a4dd93621eb0ba11",
+  "description": "Drafts personalized offer letters based on finalized compensation, role details, and company templates; upon recruiter approval, sends the offer via Gmail.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "offer_letter": "string",
+    "candidate_name": "string",
+    "role_title": "string",
+    "compensation": {
+      "base_salary": "string",
+      "bonus": "string",
+      "equity": "string",
+      "benefits": [
+        "string"
+      ]
+    },
+    "start_date": "string",
+    "acceptance_deadline": "string",
+    "email_status": "string"
+  },
+  "example_response": {
+    "offer_letter": "sample string",
+    "candidate_name": "sample string",
+    "role_title": "sample string",
+    "compensation": {
+      "base_salary": "sample string",
+      "bonus": "sample string",
+      "equity": "sample string",
+      "benefits": [
+        "sample string"
+      ]
+    },
+    "start_date": "sample string",
+    "acceptance_deadline": "sample string",
+    "email_status": "sample string"
+  }
+}

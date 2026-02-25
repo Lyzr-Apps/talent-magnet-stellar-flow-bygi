@@ -1,0 +1,104 @@
+{
+  "project": "TalentFlow AI - Recruitment Assistant Platform",
+  "created_at": "2026-02-25",
+  "agents": {
+    "candidate_sourcing_agent": {
+      "agent_id": "699ef2837b2f70521d37b738",
+      "name": "Candidate Sourcing Agent",
+      "provider": "Perplexity",
+      "model": "sonar-pro",
+      "temperature": 0.3,
+      "top_p": 1,
+      "tools": [],
+      "capabilities": ["web_search"],
+      "response_schema_file": "response_schemas/candidate_sourcing_agent_response.json"
+    },
+    "candidate_matching_agent": {
+      "agent_id": "699ef284cbb0a5d344247863",
+      "name": "Candidate Matching Agent",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.3,
+      "top_p": 1,
+      "tools": [],
+      "capabilities": [],
+      "response_schema_file": "response_schemas/candidate_matching_agent_response.json"
+    },
+    "candidate_evaluation_agent": {
+      "agent_id": "699ef2847b2f70521d37b73a",
+      "name": "Candidate Evaluation Agent",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.4,
+      "top_p": 0.95,
+      "tools": [],
+      "capabilities": [],
+      "response_schema_file": "response_schemas/candidate_evaluation_agent_response.json"
+    },
+    "interview_scheduler_agent": {
+      "agent_id": "699ef2d4a4dd93621eb0ba07",
+      "name": "Interview Scheduler Agent",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.2,
+      "top_p": 1,
+      "tools": ["googlecalendar", "gmail"],
+      "capabilities": ["calendar_scheduling", "email_sending"],
+      "response_schema_file": "response_schemas/interview_scheduler_agent_response.json"
+    },
+    "interview_analysis_agent": {
+      "agent_id": "699ef2e57b2f70521d37b7c3",
+      "name": "Interview Analysis Agent",
+      "provider": "Anthropic",
+      "model": "claude-sonnet-4-5",
+      "temperature": 0.3,
+      "top_p": 1,
+      "tools": [],
+      "capabilities": [],
+      "response_schema_file": "response_schemas/interview_analysis_agent_response.json"
+    },
+    "compensation_negotiation_agent": {
+      "agent_id": "699ef2abc12ecc80678f9d37",
+      "name": "Compensation Negotiation Agent",
+      "provider": "Perplexity",
+      "model": "sonar-pro",
+      "temperature": 0.4,
+      "top_p": 0.95,
+      "tools": [],
+      "capabilities": ["web_search"],
+      "response_schema_file": "response_schemas/compensation_negotiation_agent_response.json"
+    },
+    "offer_generation_agent": {
+      "agent_id": "699ef2d5a4dd93621eb0ba11",
+      "name": "Offer Generation Agent",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.3,
+      "top_p": 1,
+      "tools": ["gmail"],
+      "capabilities": ["email_sending"],
+      "response_schema_file": "response_schemas/offer_generation_agent_response.json"
+    }
+  },
+  "workflow": {
+    "pipeline": [
+      "input_node",
+      "sourcing_agent",
+      "matching_agent",
+      "evaluation_agent",
+      "scheduler_agent",
+      "analysis_agent",
+      "negotiation_agent",
+      "offer_agent"
+    ],
+    "edges": [
+      { "source": "input_node", "target": "sourcing_agent" },
+      { "source": "sourcing_agent", "target": "matching_agent" },
+      { "source": "matching_agent", "target": "evaluation_agent" },
+      { "source": "evaluation_agent", "target": "scheduler_agent" },
+      { "source": "scheduler_agent", "target": "analysis_agent" },
+      { "source": "analysis_agent", "target": "negotiation_agent" },
+      { "source": "negotiation_agent", "target": "offer_agent" }
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "agent_name": "Candidate Evaluation Agent",
+  "agent_id": "699ef2847b2f70521d37b73a",
+  "description": "Conducts interactive screening assessments with candidates via chat, asks role-specific questions, evaluates responses, and generates structured suitability reports.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "candidate_name": "string",
+    "evaluation": {
+      "technical_score": "string",
+      "communication_score": "string",
+      "experience_score": "string",
+      "culture_fit_score": "string",
+      "overall_score": "string"
+    },
+    "recommendation": "string",
+    "strengths": [
+      "string"
+    ],
+    "concerns": [
+      "string"
+    ],
+    "key_observations": "string",
+    "screening_questions": [
+      "string"
+    ]
+  },
+  "example_response": {
+    "candidate_name": "sample string",
+    "evaluation": {
+      "technical_score": "sample string",
+      "communication_score": "sample string",
+      "experience_score": "sample string",
+      "culture_fit_score": "sample string",
+      "overall_score": "sample string"
+    },
+    "recommendation": "sample string",
+    "strengths": [
+      "sample string"
+    ],
+    "concerns": [
+      "sample string"
+    ],
+    "key_observations": "sample string",
+    "screening_questions": [
+      "sample string"
+    ]
+  }
+}
